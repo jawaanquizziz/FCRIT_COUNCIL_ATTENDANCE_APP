@@ -1,0 +1,27 @@
+# Environment & Secrets (NEVER commit credentials)
+.env
+**/.env
+**/.env.local
+*.pem
+*.key
+
+# Dependencies & Build Artifacts
+**/node_modules/
+**/dist/
+**/coverage/
+frontend/
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+*.apk
+*.aab
+*.ipa
+
+# Logs & OS Files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
